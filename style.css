@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+}
+
+.topbar {
+    background-color: #11102b;
+    overflow: hidden;
+    height: 67px;
+    width: 100%;
+    top: 1;
+    display: flex;
+    align-items: center;
+  }
+  
+  .topbar a{
+    color: white;
+    text-decoration: none;
+    margin-left: 50px;
+    margin: 30px;
+    font-size: 20px;
+  }
+
+  .topbar a:hover {
+    color:#868686;
+    transition: 0.5s;
+  }
+
+  .helloname {
+    margin-left: 20vh;
+    margin-top: 20vh;
+    color: azure;
+    font-size: 80px;
+  }
+  
+  .logo {
+    top: 1px;
+    margin-left: 200vh;
+    position: absolute;
+    width: 50px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+  .gio {
+    color: rgb(0, 0, 44);
+    transition: 10s;
+  }
+
+  .gio:hover {
+    transition: 1s;
+    color: white;
+  }
+  
+  .lorem {
+    color: white;
+    margin-left: 30vh;
+    font-size: 30px;
+  }
+
+  .show {
+    color: white;
+    position: absolute;
+    margin-left: 101vh;
+    margin-top: -22vh;
+  }
+
+  .img {
+    width: 500px;
+    border-radius: 50px;
+    margin-left: 140vh;
+    position: absolute;
+    margin-top: -35vh;
+  }
+
